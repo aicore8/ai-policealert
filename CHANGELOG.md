@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.8](https://github.com/aicore8/ai-policealert/compare/v0.1.7...v0.1.8) (2026-12-22)
+
+
+### Performance
+
+* **ui:** ship the variable Inter and Unbounded fonts, 11 font files instead of 64 ([efab98b](https://github.com/aicore8/ai-policealert/commit/efab98b09b5d09c149bd3c216272a87e72f6c9fe))
+
 ## [0.1.7](https://github.com/aicore8/ai-policealert/compare/v0.1.6...v0.1.7) (2026-11-18)
 
 
